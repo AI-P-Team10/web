@@ -1,0 +1,48 @@
+:root {
+  /* Figma ⭐⭐⭐디자인⭐⭐⭐ & AppTheme 기준 색상 토큰 */
+  --color-bg: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f8fafc;
+  --color-surface-muted: #f2f4f6;
+  --color-border: #e5e8eb;
+  --color-border-subtle: #eef1f4;
+
+  --color-primary: #3182f6;
+  --color-primary-hover: #1b64da;
+  --color-primary-soft: #edf4ff;
+  --color-primary-soft-hover: #dfecff;
+
+  --color-text: #191f28;
+  --color-text-secondary: #4e5968;
+  --color-text-muted: #647184;
+  --color-text-subtle: #8b95a1;
+
+  /* 상태 배지 색상 (Figma A02 / A06 기준) */
+  --status-unreviewed-bg: #edf4ff;
+  --status-unreviewed-text: #3182f6;
+
+  --status-reviewing-bg: #eef2ff;
+  --status-reviewing-text: #2563eb;
+
+  --status-in-progress-bg: #fff4e5;
+  --status-in-progress-text: #d97706;
+
+  --status-done-bg: #e6f7ee;
+  --status-done-text: #0f9d58;
+
+  /* 위험성 / 경고 */
+  --color-danger-bg: #fef2f2;
+  --color-danger-text: #dc2626;
+  --color-warning-bg: #fffbeb;
+  --color-warning-text: #b45309;
+
+  /* 레이아웃 치수 (Figma 1440x936 기준) — Tailwind v4 --radius-* 충돌 방지를 위해 --app-radius-* 사용 */
+  --sidebar-width: 224px;
+  --topbar-height: 60px;
+  --app-radius-sm: 8px;
+  --app-radius-md: 12px;
+  --app-radius-lg: 16px;
+  --app-radius-xl: 20px;
+
+  --font-sans: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
